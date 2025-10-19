@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "vorname": "Sandrine ",
+        "nachname": "Mabiala ",
+        "geburtsdatum": "2004-12-14",
+        "strasse": "breitestraße 11",
+        "plz": "38300",
+        "stadt": "Wolfenbüttel",
+        "email": "sandrine@gmail.com",
+        "telefon": "+4915315478226",
+        "kurse": [],
+        "gesamtnote": null,
+        "gesamt_credits": 0
+    }
+]

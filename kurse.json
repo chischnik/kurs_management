@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Mathematik 1",
+        "dozent": "Prof. Schmidt",
+        "semester": 1,
+        "credits": 5,
+        "note": 2.0,
+        "abgeschlossen": true
+    },
+    {
+        "name": "Programmierung",
+        "dozent": "Prof. Müller",
+        "semester": 1,
+        "credits": 5,
+        "note": 1.7,
+        "abgeschlossen": true
+    },
+    {
+        "name": "Physik",
+        "dozent": "Prof. Weber",
+        "semester": 2,
+        "credits": 5,
+        "note": null,
+        "abgeschlossen": false
+    }
+]
